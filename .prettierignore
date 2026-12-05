@@ -1,0 +1,11 @@
+node_modules
+.next
+dist
+build
+out
+coverage
+.git
+.env*
+pnpm-lock.yaml
+package-lock.json
+next-env.d.ts
